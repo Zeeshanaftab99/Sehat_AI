@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Vector Store (too large)
+vectorstore/
+
+# Node
+node_modules/
+
+# Build
+frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db
